@@ -1,0 +1,8 @@
+a,b= map(int,input("enter a and b values").split())
+print(a+b)
+print(a-b)
+print(a*b)
+print(a%b)
+print(a/b)
+print(a//b)
+print(a**b)

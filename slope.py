@@ -1,0 +1,8 @@
+#fimd the slop of a line for given 2 points (x1,y1) and (x2,y2) using formula dis=(y2-y1)/(x2-x1)
+#x1=int(input("enter x1 value"))
+#x2=int(input("enter x2 value"))
+#y1=int(input("enter y1 value"))
+#y2=int(input("enter y2 value"))
+x1,x2,y1,y2=map(int,input().split())
+s=(y2-y1)/(x2-x1)
+print("slope of given numbers:"'{:.2f}'.format(s))
